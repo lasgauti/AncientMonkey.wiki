@@ -13,4 +13,4 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 
 # Example
 
-> Bruh
+* hi
