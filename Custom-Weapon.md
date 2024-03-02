@@ -14,5 +14,6 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 # Example
 This Example is the dart weapon.       
                    
+![image_2024-03-02_130028481](https://github.com/lasgauti/AncientMonkey/assets/157837206/667f787c-c60a-43e3-b488-c80e12e65fb9)
 
 
