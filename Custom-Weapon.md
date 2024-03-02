@@ -12,10 +12,10 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 `public abstract void EditTower(Tower tower);` WeaponTemplate.EditTower is called when you select this weapon.
 
 # Example
-This Example is the dart weapon.
-public class Giant : BaseClass
-    {
-        public override string Name => "Giant";
+This Example is the dart weapon.                                                
+public class Giant : BaseClass                                    
+    {                                    
+        public override string Name => "Giant";                                    
         public override string Description => "With Dr.Monkeys Giant Potion all monkeys can grow to the size of pat fusty";
 
         public override string Pros => "All Towers Become BIG";
