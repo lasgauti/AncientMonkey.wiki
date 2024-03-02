@@ -13,7 +13,10 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 
 # Example
 This Example is the dart weapon.   
-                                             
+
+
+
+                                  
 public class Giant : BaseClass
     {
         public override string Name => "Giant";
