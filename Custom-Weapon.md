@@ -12,12 +12,13 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 `public abstract void EditTower(Tower tower);` WeaponTemplate.EditTower is called when you select this weapon.
 
 # Example
-This Example is the dart weapon.                           
-public class Dart : WeaponTemplate                                                           
-   {                                                                                             
-        public override int SandboxIndex => 1;                                                    
-        public override Rarity WeaponRarity => Rarity.Common;                                     
-        public override string WeaponName => "Dart";                                              
+This Example is the dart weapon.       
+                    
+  public class Dart : WeaponTemplate
+    {
+        public override int SandboxIndex => 1;
+        public override Rarity WeaponRarity => Rarity.Common;
+        public override string WeaponName => "Dart";
         public override string Icon => VanillaSprites.SharpShotsUpgradeIcon;
         public override void EditTower(Tower tower)
         {
