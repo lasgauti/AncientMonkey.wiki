@@ -17,12 +17,12 @@ This Example is the dart weapon.
 public class Giant : BaseClass
     {
        
-
+ public override string Description => "With Dr.Monkeys Giant Potion all monkeys can grow to the size of pat fusty";
 public class Giant : BaseClass
     {
         public override string Cons => "FirstLineOfCons\nSecondLineOfCons";
 
-        public override string Description => "With Dr.Monkeys Giant Potion all monkeys can grow to the size of pat fusty";
+       
 
         public override string Pros => "All Towers Become BIG";
 
