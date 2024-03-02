@@ -12,7 +12,7 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 `public abstract void EditTower(Tower tower);` WeaponTemplate.EditTower is called when you select this weapon.
 
 # Example
-`This Example is the dart weapon.   
+`This Example is the dart weapon.   `
 
   public class Dart : WeaponTemplate
     {
