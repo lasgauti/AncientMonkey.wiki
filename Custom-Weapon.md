@@ -13,6 +13,6 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 
 # Example
 This Example is the dart weapon.       
-                    
+                   
 
-![coin-spritesheet](https://github.com/lasgauti/AncientMonkey/assets/157837206/cd3c12dd-ce84-429d-b707-379c069ca9a8)
+
