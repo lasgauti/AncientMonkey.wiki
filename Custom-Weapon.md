@@ -16,16 +16,18 @@ This Example is the dart weapon.
 
 
 
-                                  
-    public override string Pros => "All Towers Become BIG";
-
-    public override string Cons => "FirstLineOfCons\nSecondLineOfCons";
-
-    public override Sprite Icon => ModContent.GetSprite<ClassesRemasteredMain>("Giant");
-    public override void EditTower(Tower tower)
+  public class Dart : WeaponTemplate
     {
-        var Tower = tower.rootModel.Cast<TowerModel>().Duplicate();
-        Tower.displayScale = 1.3f;
-        tower.UpdateRootModel(Tower);
+        public override int SandboxIndex => 1;
+        public override Rarity WeaponRarity => Rarity.Common;
+        public override string WeaponName => "Dart";
+        public override string Icon => VanillaSprites.SharpShotsUpgradeIcon;
+        public override void EditTower(Tower tower)
+        {
+            var towerModel = tower.rootModel.Duplicate().Cast<TowerModel>();
+            var wpn = Game.instance.model.GetTowerFromId("DartMonkey").GetAttackModel().Duplicate();
+            wpn.range = tower.towerModel.range;
+            towerModel.AddBehavior(wpn);
+            tower.UpdateRootModel(towerModel);
+        }
     }
-}
