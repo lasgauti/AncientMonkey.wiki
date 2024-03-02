@@ -13,5 +13,20 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 
 # Example
 This Example is the dart weapon.
+public class Giant : BaseClass
+    {
+        public override string Name => "Giant";
+        public override string Description => "With Dr.Monkeys Giant Potion all monkeys can grow to the size of pat fusty";
 
-public class Dart  WeaponTemplate.txt(https://github.com/lasgauti/AncientMonkey/files/14470183/public.class.Dart.WeaponTemplate.txt)
+        public override string Pros => "All Towers Become BIG";
+
+        public override string Cons => "FirstLineOfCons\nSecondLineOfCons";
+
+        public override Sprite Icon => ModContent.GetSprite<ClassesRemasteredMain>("Giant");
+        public override void EditTower(Tower tower)
+        {
+            var Tower = tower.rootModel.Cast<TowerModel>().Duplicate();
+            Tower.displayScale = 1.3f;
+            tower.UpdateRootModel(Tower);
+        }
+    }
