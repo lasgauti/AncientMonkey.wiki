@@ -14,4 +14,4 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 # Example
 This Example is the dart weapon.
 
-[public class Dart  WeaponTemplate.txt](https://github.com/lasgauti/AncientMonkey/files/14470183/public.class.Dart.WeaponTemplate.txt)
+public class Dart  WeaponTemplate.txt(https://github.com/lasgauti/AncientMonkey/files/14470183/public.class.Dart.WeaponTemplate.txt)
