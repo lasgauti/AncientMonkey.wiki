@@ -16,7 +16,7 @@ This Example is the dart weapon.
 
 public class Giant : BaseClass
     {
-        public override string Pros => "All Towers Become BIG";
+       
 
         public override string Name => "Giant";
 
@@ -24,7 +24,10 @@ public class Giant : BaseClass
 
         public override string Description => "With Dr.Monkeys Giant Potion all monkeys can grow to the size of pat fusty";
 
+        public override string Pros => "All Towers Become BIG";
+
         public override Sprite Icon => ModContent.GetSprite<ClassesRemasteredMain>("Giant");
+
         public override void EditTower(Tower tower)
         {`
             var Tower = tower.rootModel.Cast<TowerModel>().Duplicate();
