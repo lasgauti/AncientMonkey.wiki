@@ -28,4 +28,4 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
             towerModel.AddBehavior(wpn);
             tower.UpdateRootModel(towerModel);
         }
-    }
+    }`
