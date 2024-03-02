@@ -13,7 +13,7 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 
 # Example
 This Example is the dart weapon.                           
-__public class Dart : WeaponTemplate   __                                                            
+_public class Dart : WeaponTemplate  _                                                           
    {                                                                                             
         public override int SandboxIndex => 1;                                                    
         public override Rarity WeaponRarity => Rarity.Common;                                     
