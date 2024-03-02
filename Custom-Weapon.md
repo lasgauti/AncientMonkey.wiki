@@ -1,7 +1,7 @@
 # WeaponTemplate Class
 WeaponTeplate is a class that contains all info about weapons. Once the game start, all the info are put into a list that contains all weapons data.
 # Properties
-`public abstract int SandboxIndex { get; }` WeaponTemplate.SandboxIndex is the order of the weapon in the sandbox panel. Common is 1 and Godly is 6
+`public abstract int SandboxIndex { get; }` WeaponTemplate.SandboxIndex is the order of the weapon in the sandbox panel. Common is 1 and Godly is 6.
 
 `public abstract Rarity WeaponRarity { get; }` WeaponTemplate.WeaponRarity is the rarity of the weapon. The enumerated Rarity contains all 6 rarity from Common to Godly.
 
@@ -12,6 +12,6 @@ WeaponTeplate is a class that contains all info about weapons. Once the game sta
 `public abstract void EditTower(Tower tower);` WeaponTemplate.EditTower is called when you select this weapon.
 
 # Example
+This Example is the dart weapon.
 
-***
-The Fuck
+[public class Dart  WeaponTemplate.txt](https://github.com/lasgauti/AncientMonkey/files/14470183/public.class.Dart.WeaponTemplate.txt)
